@@ -1,6 +1,6 @@
 # C# gyakorló feladatok kezdőknek
 
-Ujjgyakorlat az eddigi tananyaghoz: Console alapok, típusok, elágazások, try–catch, for / while / do–while, Random.
+Ujjgyakorlat az eddigi tananyaghoz: Console alapok, típusok, elágazások, try–catch, for / while / do–while, Random, tömbök, `List<T>`, eljárások, függvények, Dictionary.
 
 ## Használat
 
@@ -70,3 +70,47 @@ Nehézség: ★ = alap, ★★ = könnyű, ★★★ = közepes, ★★★★ = 
 | 28 | `28_Szamkitalalo.cs` – Számkitaláló tippszámlálóval | ★★★★ | Random, do – while, if – else if, számláló |
 | 29 | `29_KoPapirOllo.cs` – Kő–papír–olló döntetlen-kezeléssel | ★★★★ | Random, do – while, összetett feltétel (&&, ||), else if |
 | 30 | `30_Menu.cs` – Menüs program | ★★★★ | do – while, switch, try – catch együtt |
+
+## G) Tömbök és listák
+
+| # | Feladat | Nehézség | Téma |
+|---|---|---|---|
+| 31 | `31_TombFordit.cs` – Beolvasás és fordított kiírás | ★★☆☆ | `int[]` tömb, for ciklus, indexelés |
+| 32 | `32_OsszegAtlagTomb.cs` – Összeg és átlag | ★★☆☆ | Random, tömb feltöltése, összegző változó, átlag |
+| 33 | `33_MinMax.cs` – Legkisebb és legnagyobb elem | ★★★☆ | kereséstétel tömbben, min/max kiválasztás, index tárolása |
+| 34 | `34_ParosElemek.cs` – Páros elemek | ★★☆☆ | szűrés tömbben, számlálás, % (osztási maradék) |
+| 35 | `35_LinearisKereses.cs` – Keresés a tömbben | ★★★☆ | lineáris keresés, break, -1 mint „nincs találat” jelzés |
+| 36 | `36_CsereMegfordit.cs` – Elemek cseréje és a tömb megfordítása | ★★★☆ | két elem cseréje segédváltozóval, tömb megfordítása helyben |
+| 37 | `37_ListaEpites.cs` – Lista építése és törlés | ★★★☆ | `List<int>`, Add, Count, RemoveAt, törlés visszafelé haladó ciklussal |
+| 38 | `38_Rendezes.cs` – Rendezés buborékrendezéssel | ★★★★ | egymásba ágyazott for, elemcsere, tömb másolása, Array.Sort |
+| 39 | `39_Szetvalogatas.cs` – Szétválogatás páros és páratlan listába | ★★★☆ | `List<int>`, foreach, több lista kezelése |
+| 40 | `40_Duplikatumok.cs` – Többször szereplő elemek | ★★★★ | egymásba ágyazott ciklusok, számlálás, első előfordulás vizsgálata |
+
+## H) Eljárások, függvények, összetett adatszerkezetek
+
+| # | Feladat | Nehézség | Téma |
+|---|---|---|---|
+| 41 | `41_TombKiirEljaras.cs` – Eljárás: tömb kiírása és feltöltése | ★★☆☆ | static void eljárás, paraméter, a tömb referencia szerint adódik át |
+| 42 | `42_OsszegAtlagFuggveny.cs` – Függvény: összeg és átlag | ★★★☆ | static függvény, return, függvény hívása függvényből |
+| 43 | `43_TartalmazRendezett.cs` – Függvények bool visszatéréssel | ★★★☆ | bool függvény, korai return, ciklus függvényben |
+| 44 | `44_FeltoltSzur.cs` – Függvények, amelyek tömböt adnak vissza | ★★★☆ | tömb visszaadása függvényből, szűrés új tömbbe |
+| 45 | `45_RefOutParameter.cs` – ref és out paraméterek | ★★★★ | ref, out, érték szerinti és referencia szerinti átadás |
+| 46 | `46_Matrix.cs` – Kétdimenziós tömb (mátrix) | ★★★★ | `int[,]`, GetLength, egymásba ágyazott for, eljárás és függvények mátrixszal |
+| 47 | `47_TanuloLista.cs` – Osztály és objektumok listája | ★★★★ | saját osztály, `List<Tanulo>`, függvények listával |
+| 48 | `48_KeresesSzures.cs` – Keresés és szűrés objektumlistában | ★★★★ | `List<Tanulo>`, string.Contains, foreach, LINQ Where |
+| 49 | `49_SzoGyakorisag.cs` – Szógyakoriság Dictionary-vel | ★★★★ | `Dictionary<string, int>`, Split, ContainsKey, foreach KeyValuePair |
+| 50 | `50_Termekkezelo.cs` – Termékkezelő menüs program | ★★★★ | `List<Termek>`, menü (do – while, switch, try – catch), eljárások és függvények együtt |
+
+## I) Összetett feladatok: játékok és szimulációk
+
+Ezek a feladatok az eddig tanultakat együtt használják: elágazások (if – else, switch), eljárások és függvények, tömbök és listák, véletlenszám-generálás. A feladat elején a **KÖTELEZŐ FÜGGVÉNYEK** listában látod, milyen függvényekre bontsd a programot.
+
+| # | Feladat | Nehézség | Téma |
+|---|---|---|---|
+| 51 | `51_LottoSorsolas.cs` – Lottósorsolás (ötös és hatos lottó) | ★★★★ | switch a játéktípusra, ismétlés nélküli sorsolás, tippek ellenőrzése, találatok számlálása |
+| 52 | `52_LottoStatisztika.cs` – Lottó szimuláció és statisztika | ★★★★ | sokszori sorsolás, gyakoriság-tömb, nyeremény switch-csel, long, max/min index |
+| 53 | `53_Kockapoker.cs` – Kockapóker a gép ellen | ★★★★ | dobókockák tömbben, gyakoriság, kombinációk felismerése if – else if lánccal, Split |
+| 54 | `54_Rulett.cs` – Rulett | ★★★★ | menü switch-csel, fogadástípusok, piros számok tömbje, előzmények `List<int>`-ben |
+| 55 | `55_Akasztofa.cs` – Akasztófa | ★★★★ | véletlen szó, `char[]` állapot, `List<char>` tippek, rajz switch-csel |
+| 56 | `56_Torpedo.cs` – Torpedó | ★★★★ | `int[,]` tábla, véletlen hajóelhelyezés ütközés nélkül, koordináta feldolgozása, out paraméter |
+| 57 | `57_Huszonegy.cs` – Huszonegy magyar kártyával | ★★★★ | `List<string>` pakli, keverés, kártyaérték switch-csel, bank logikája, zsetonkezelés |
